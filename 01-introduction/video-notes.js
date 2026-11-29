@@ -58,3 +58,37 @@ console.log(age);
 // This can cause hidden bugs, which is why let and const are preferred.
 
 // RULE: use const by default, use let if the value will change, avoid var.
+
+// ================== DATA TYPES & TYPEOF ================================
+const firstName = "Veysel";
+console.log(typeof(firstName));
+
+// string: text data. Written with single ('') or double ("") quotes.
+
+const nameLength = "6";
+console.log(typeof(nameLength));
+// Even numbers inside quotes are treated as strings: "21" is a string
+
+// integer
+const myAge = 21;
+console.log(typeof(myAge));
+
+// decimal
+const price = 21.4;
+console.log(typeof(price));
+
+// negative
+const temperature = -21;
+console.log(typeof(temperature));
+
+// number: all numbers (integers, decimals, negatives), written without quotes.
+
+const hasJob = true;
+console.log(typeof(hasJob));
+
+// boolean: a data type with only two values: true or false.
+
+console.log(typeof "21"); 
+console.log(typeof 21);   
+
+// typeof: an operator that returns the type of a value, e.g. typeof 21 -> "number"
