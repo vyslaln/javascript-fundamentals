@@ -92,3 +92,32 @@ console.log(typeof "21");
 console.log(typeof 21);   
 
 // typeof: an operator that returns the type of a value, e.g. typeof 21 -> "number"
+
+// ================== TYPE CONVERSION ================================
+console.log(Number("21px"));
+// Number(): converts a string to a number, if the string contains a valid number.
+// The whole string must be a number, otherwise it returns NaN.
+
+console.log(parseInt("21px"));
+console.log(parseInt("21.7px"));
+console.log(parseInt("px21"));
+// parseInt(): reads a string from left to right and returns the integer part.
+// It stops at the first non-number character and does not round.
+
+console.log(parseFloat("21.7px"));
+console.log(parseFloat("px21"));
+console.log(parseFloat("21px"));
+// parseFloat(): works like parseInt, but keeps the decimal part.
+
+console.log(myAge.toString());
+console.log(typeof myAge.toString());
+// toString(): converts a value to a string.
+
+// Note: NaN (Not a Number) is not an error, it's a value. The program keeps running.
+
+console.log(price.toFixed(2));
+console.log(typeof(price.toFixed(2)));
+console.log((21.456).toFixed(2));
+// toFixed(n): rounds a number to n decimal places and returns it as a STRING.
+// It adds zeros if needed.
+// If you need to use the result in calculations, convert it back to a number.
