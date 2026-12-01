@@ -51,3 +51,40 @@ console.log(skills);
 // pop() removes the last element of the array.
 // Accessing a non-existent index returns undefined.
 // The contents of a const array can be changed, but the array cannot be reassigned (TypeError).
+
+// ================== OBJECTS ================================
+const person = {
+    firstName: "Veysel",
+    lastName: "Alan",
+    age: 21,
+    city: "Istanbul",
+    hasJob: true
+};
+
+console.log(person.firstName);
+console.log(person["firstName"]);
+console.log(typeof(person));
+
+console.log(person);
+console.log(person["city"]);
+console.log(person.job);
+
+person.age = 22;
+person.job = "Digital printing operator";
+console.log(person);
+
+const config = {theme: "dark"};
+Object.freeze(config);
+
+config.theme = "light";
+config.language = "tr";
+console.log(config);
+
+// Objects store data as key: value pairs, written inside curly braces {}.
+// Unlike arrays there is no order: values are accessed by name, not by index.
+// Access a value with dot notation (person.age) or bracket notation (person["age"]).
+// Accessing a key that doesn't exist returns undefined.
+// You can update a value (person.age = 22) or add a new key (person.job = "...").
+// The contents of a const object can be changed, but the object cannot be reassigned.
+// Object.freeze(obj) locks the object; changes are silently ignored.
+// The typeof of an object is "object".
