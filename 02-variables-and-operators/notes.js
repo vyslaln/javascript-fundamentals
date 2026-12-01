@@ -88,3 +88,34 @@ console.log(config);
 // The contents of a const object can be changed, but the object cannot be reassigned.
 // Object.freeze(obj) locks the object; changes are silently ignored.
 // The typeof of an object is "object".
+
+// ================== COMPARISON OPERATORS ================================
+console.log(21 > 18);
+console.log(21 < 18);
+console.log(21 >= 21);
+console.log(5 == 5);
+console.log(5 == "5");
+console.log(5 === "5");
+console.log(5 != "5");
+console.log(5 !== "5");
+
+// Comparison operators compare two values and always return true or false.
+// > greater than, < less than, >= greater than or equal to, <= less than or equal to.
+// == only compares values, converting types implicitly first (type coercion). 5 == "5" -> true
+// === compares both value and type, does not convert types. 5 === "5" -> false
+// The != and !== operators are their "not equal to" counterparts.
+// Rule: always use === and !==.
+
+// ================== LOGICAL OPERATORS ================================
+const userAge = 21;
+const userHasJob = true;
+
+console.log(userAge >= 18 && userHasJob);
+console.log(userAge >= 30 && userHasJob);
+console.log(userAge >= 30 || userHasJob);
+console.log(!userHasJob);
+console.log(!(userAge >= 18));
+
+// && (AND): returns true if both sides are true.
+// || (OR): returns true if at least one side is true.
+// NOT (!): returns the opposite of the value.
